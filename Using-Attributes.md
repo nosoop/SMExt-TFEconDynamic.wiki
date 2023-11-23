@@ -20,6 +20,8 @@ Use the `attributes_game` section in the weapon's entry:
 }
 ```
 
+`attributes_custom` is a section for attributes using the [Custom Attribute Framework](https://github.com/nosoop/SM-TFCustAttr).  While formatted similarly, it is a separate, older (but still usable) ecosystem.
+
 ## TF2Items
 
 The [manager's configuration](https://github.com/nosoop/SMExt-TF2Items/blob/11784a8f6b738e80a77c030cf8435af3b552ea16/tf2items.weapons.example.txt#L11-L14) uses a semicolon-separated pair denoting the attribute definition index and value:
